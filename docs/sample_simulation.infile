@@ -1,0 +1,39 @@
+# ==============================================================================
+# Sample Configuration Template: 2D Aerodynamic Topology Optimization (Re = 1000)
+# ==============================================================================
+# Note: Proprietary solver binaries and institution-specific paths are omitted.
+
+DefineConst = Reynolds, 1000.0
+DefineConst = alpha_deg, 5.0
+DefineConst = length, 6.0
+DefineConst = height, 1.5
+DefineConst = refinement, 64
+DefineConst = endTime, 2000.0
+DefineConst = delta_t, 0.01
+
+# --- Objective Function Weights (Global Cost Functional J) ---
+# J = c1*J1 (viscous dissipation) + c2*J2 (pressure gradient) + c4*J4 (perimeter) + c_lift*J_lift
+Phasefield.TopologyOptimization.FluidDynamic = 1
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term1 = 0.01
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term2 = 0.01
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term3 = 0.0
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term4 = 0.10
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term5 = 0.0
+Phasefield.TopologyOptimization.FluidDynamic.coeff_term6 = 0.0
+Phasefield.TopologyOptimization.FluidDynamic.coeff_lift  = -0.10
+Phasefield.TopologyOptimization.FluidDynamic.alpha_deg   = alpha_deg
+Phasefield.TopologyOptimization.FluidDynamic.scale_factor_o = 1.0
+
+# --- Staggered Time-Stepping Decoupling ---
+# Freezes topology evolution for N fluid timesteps to ensure boundary-layer convergence
+FluidDynamics.nast3d.countersize = 1
+Phasefield.TopologyOptimization.countersize = 10
+
+# --- Phase-Field Interface & Volume Preservation ---
+Phasefield.Type = standard
+Phasefield.EPS = interfaceThickness / 2.4674011
+Phasefield.Constrain.Volume = 1
+Phasefield.Constrain.Volume.Tolerance = 1e-4
+Phasefield.Constrain.Volume.PreservedIterations = 50
+Settings.writeTimesteps.Type = frameLimit
+Settings.writeTimesteps.TotalFrames = 100
