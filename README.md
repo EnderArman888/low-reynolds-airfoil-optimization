@@ -24,6 +24,10 @@ Cross-validation of the extracted geometries in **ANSYS Fluent** confirmed that 
                                         ├──► [contour_extractor.py] ──► airfoil_normalized.dat
                                         └──► [compute_true_aoa.py]  ──► Effective True AoA
 
+```
+
+---
+
 ## Full Thesis & Citation
 
 The complete Bachelor's Thesis manuscript is publicly available on ResearchGate: **[Topological Optimization of an Airfoil (DOI: 10.13140/RG.2.2.15860.59525)](https://www.researchgate.net/publication/419337112_Topological_Optimization_of_an_airfoil)**
@@ -37,5 +41,6 @@ The complete Bachelor's Thesis manuscript is publicly available on ResearchGate:
   year         = {2026},
   month        = {August},
   doi          = {10.13140/RG.2.2.15860.59525},
-  url          = {[https://www.researchgate.net/publication/419337112_Topological_Optimization_of_an_airfoil](https://www.researchgate.net/publication/419337112_Topological_Optimization_of_an_airfoil)}
+  url          = {https://www.researchgate.net/publication/419337112_Topological_Optimization_of_an_airfoil}
 }
+```
