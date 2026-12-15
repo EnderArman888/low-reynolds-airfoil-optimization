@@ -1,0 +1,22 @@
+```yaml
+cff-version: 1.2.0
+message: "If you use this software or the associated aerodynamic optimization dataset, please cite the Bachelor's Thesis below."
+title: "Aerodynamic Topology Optimization at Ultra-Low Reynolds Numbers (Re = 1000)"
+authors:
+  - family-names: "Mirahasani"
+    given-names: "Arman"
+date-released: 2026-08-31
+url: "https://github.com/EnderArman888/low-reynolds-airfoil-optimization"
+preferred-citation:
+  type: thesis
+  thesis-type: "Bachelor's Thesis"
+  title: "Topological Optimization of an Airfoil"
+  authors:
+    - family-names: "Mirahasani"
+      given-names: "Arman"
+  institution:
+    name: "Karlsruhe Institute of Technology (KIT)"
+  year: 2026
+  month: 8
+  doi: "10.13140/RG.2.2.15860.59525"
+  url: "https://www.researchgate.net/publication/419337112_Topological_Optimization_of_an_airfoil"
